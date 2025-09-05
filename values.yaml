@@ -1,0 +1,4 @@
+image:
+  repository: fastapi-app
+  tag: latest
+  pullPolicy: Never  # Tells Kubernetes not to pull from registry
